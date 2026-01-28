@@ -33,13 +33,29 @@ VITE_FIREBASE_APP_ID=234598789798798fg3-034
 
 ``` 
 
-After setting up necessary configuration,
-create a **Database** and choose **Cloud Firestore** and start in test mode
+After setting up necessary configuration:
+- Create a **Database** → **Cloud Firestore** and start in test mode
+- Go to **Authentication** → **Get started** → enable **Email/Password** (and optionally **Google**, **Facebook**, **GitHub** if you use social sign-in). Otherwise you’ll get `CONFIGURATION_NOT_FOUND` when signing in.
 
 ### 3. Run development server
 ```sh 
 $ yarn dev
 ```
+
+### 4. (Optional) Seed fake product data
+To populate Firestore with fake products so the shop, featured, and recommended pages show data:
+
+1. **Service account key**: Firebase Console → Project Settings → Service accounts → **Generate new private key**. Save the JSON file (e.g. `my-project-firebase-adminsdk.json`).
+2. **Set env**:  
+   - Add to `.env`:  
+     `GOOGLE_APPLICATION_CREDENTIALS=./my-project-firebase-adminsdk.json`  
+   - Or set the env var when running:  
+     `GOOGLE_APPLICATION_CREDENTIALS=./path/to/key.json yarn seed`
+3. **Run**:
+```sh
+$ yarn seed
+```
+This writes 8 sample products from `data/seed-products.json` into the `products` collection. Edit that file to add or change fake data.
 
 ---
 

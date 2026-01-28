@@ -2,7 +2,7 @@
   "name": "ecommerce-react",
   "version": "1.2.0",
   "main": "index.js",
-  "author": "Julius Guevarra",
+  "author": "Naoyuki Yamamoto",
   "keywords": [
     "react-webpack",
     "boilerplate",
@@ -14,7 +14,8 @@
     "dev": "vite",
     "build": "vite build  && cd dist && cp index.html 404.html",
     "serve": "vite preview",
-    "test": "cross-env NODE_ENV=test jest --config=jest.config.json"
+    "test": "cross-env NODE_ENV=test jest --config=jest.config.json",
+    "seed": "node scripts/seed-firestore.js"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^2.0.0",
@@ -22,6 +23,7 @@
     "cross-env": "^7.0.3",
     "css-loader": "^5.2.4",
     "dotenv": "^8.2.0",
+    "firebase-admin": "^11.11.0",
     "enzyme": "^3.11.0",
     "enzyme-adapter-react-16": "^1.15.6",
     "enzyme-to-json": "^3.6.2",

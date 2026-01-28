@@ -23,6 +23,18 @@ function* handleError(e) {
   const obj = { success: false, type: 'auth', isError: true };
   yield put(setAuthenticating(false));
 
+  const msg = e?.message || '';
+  const isConfigNotFound = e?.code === 'auth/configuration-not-found'
+    || msg.includes('CONFIGURATION_NOT_FOUND');
+
+  if (isConfigNotFound) {
+    yield put(setAuthStatus({
+      ...obj,
+      message: 'Auth is not configured. In Firebase Console: Authentication → Get started → enable Email/Password and/or Google, Facebook, GitHub.'
+    }));
+    return;
+  }
+
   switch (e.code) {
     case 'auth/network-request-failed':
       yield put(setAuthStatus({ ...obj, message: 'Network error has occured. Please try again.' }));

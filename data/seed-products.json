@@ -1,0 +1,528 @@
+[
+  {
+    "name": "Classic Aviator Sunglasses",
+    "brand": "ClearSight",
+    "price": 89,
+    "maxQuantity": 60,
+    "description": "Timeless aviator design with UV400 protection. Metal frame, polarized lenses. Unisex.",
+    "keywords": ["eyeglasses", "sunglasses", "aviator", "polarized", "UV400"],
+    "sizes": [52, 55, 58],
+    "availableColors": ["#2f2f2f", "#c0c0c0", "#8b4513", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEalRQrReTjGnYRoAHH1hmjNdLlfuPqorvg&s",
+    "imageCollection": [
+      { "id": "img1a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEalRQrReTjGnYRoAHH1hmjNdLlfuPqorvg&s" },
+      { "id": "img1b", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEalRQrReTjGnYRoAHH1hmjNdLlfuPqorvg&s" }
+    ]
+  },
+  {
+    "name": "Round Optical Frames",
+    "brand": "Vintage Vision",
+    "price": 75,
+    "maxQuantity": 80,
+    "description": "Retro round acetate frames. Lightweight, ideal for nearsighted or blue-light use.",
+    "keywords": ["eyeglasses", "optical", "round", "frames", "acetate"],
+    "sizes": [48, 51, 54],
+    "availableColors": ["#2f2f2f", "#8b4513", "#4a4a4a", "#654321"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2GzFIOxFcbqr-2X12ZGxjLyrF33aaXdVKOA&s",
+    "imageCollection": [
+      { "id": "img2a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2GzFIOxFcbqr-2X12ZGxjLyrF33aaXdVKOA&s" }
+    ]
+  },
+  {
+    "name": "Cat-Eye Sunglasses",
+    "brand": "ClearSight",
+    "price": 65,
+    "maxQuantity": 70,
+    "description": "Stylish cat-eye shape with gradient lenses. Perfect for driving and outdoor wear.",
+    "keywords": ["sunglasses", "cat-eye", "eyewear", "women", "fashion"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#1a1a1a", "#c0c0c0", "#8b0000", "#4a4a4a"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIM3AHLJGj6Rwyyw9_ZSPpp1xDakuI4oQbGw&s",
+    "imageCollection": [
+      { "id": "img3a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIM3AHLJGj6Rwyyw9_ZSPpp1xDakuI4oQbGw&s" },
+      { "id": "img3b", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIM3AHLJGj6Rwyyw9_ZSPpp1xDakuI4oQbGw&s" }
+    ]
+  },
+  {
+    "name": "Blue Light Blocking Glasses",
+    "brand": "TechView",
+    "price": 45,
+    "maxQuantity": 150,
+    "description": "Anti-blue-light lenses for screen use. Reduce eye strain. No prescription needed.",
+    "keywords": ["eyeglasses", "blue light", "computer", "screen", "eyestrain"],
+    "sizes": [49, 52, 55],
+    "availableColors": ["#2f2f2f", "#4a4a4a", "#8b4513", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLO0Rb64maI7bKChRXeGi7vmvpyXhSLhdBFQ&s",
+    "imageCollection": [
+      { "id": "img4a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLO0Rb64maI7bKChRXeGi7vmvpyXhSLhdBFQ&s" }
+    ]
+  },
+  {
+    "name": "Wayfarer Sunglasses",
+    "brand": "Vintage Vision",
+    "price": 79,
+    "maxQuantity": 65,
+    "description": "Iconic wayfarer design. Durable acetate, UV400 lenses. Suits all face shapes.",
+    "keywords": ["wayfarer", "sunglasses", "eyewear", "classic", "acetate"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#8b4513", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXm1QbZg3PdY0v8iUdV51RjFshHmQ2Q2Fk3w&s",
+    "imageCollection": [
+      { "id": "img5a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXm1QbZg3PdY0v8iUdV51RjFshHmQ2Q2Fk3w&s" },
+      { "id": "img5b", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXm1QbZg3PdY0v8iUdV51RjFshHmQ2Q2Fk3w&s" }
+    ]
+  },
+  {
+    "name": "Reading Glasses +1.5",
+    "brand": "TechView",
+    "price": 28,
+    "maxQuantity": 200,
+    "description": "Ready-made reading glasses, +1.5 strength. Lightweight frame. Great for fine print.",
+    "keywords": ["reading", "eyeglasses", "readers", "magnification", "over40"],
+    "sizes": [48, 51],
+    "availableColors": ["#2f2f2f", "#c0c0c0", "#8b4513", "#4a4a4a"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTai2JmCzM7nvc3lRNWvoMW5nkMmSStx_R5Jg&s",
+    "imageCollection": [
+      { "id": "img6a", "url": "https://loremflickr.com/400/400/readers,glasses,spectacles" }
+    ]
+  },
+  {
+    "name": "Pilot-Style Optical Frames",
+    "brand": "ClearSight",
+    "price": 95,
+    "maxQuantity": 50,
+    "description": "Pilot-shaped metal optical frames. Durable, adjustable nose pads. For prescription lenses.",
+    "keywords": ["eyeglasses", "pilot", "optical", "metal", "frames"],
+    "sizes": [52, 55, 58],
+    "availableColors": ["#c0c0c0", "#2f2f2f", "#8b4513", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiA2KFg4v2W1ymt1A_WtftnTLDs_G3eESFLg&s",
+    "imageCollection": [
+      { "id": "img7a", "url": "https://loremflickr.com/400/400/glasses,frames,optical" },
+      { "id": "img7b", "url": "https://loremflickr.com/400/400/spectacles,eyewear" }
+    ]
+  },
+  {
+    "name": "Sport Wraparound Sunglasses",
+    "brand": "ActiveSight",
+    "price": 55,
+    "maxQuantity": 90,
+    "description": "Wraparound design for running, cycling, and outdoor sports. Impact-resistant, grippy temples.",
+    "keywords": ["sport", "sunglasses", "wraparound", "running", "cycling"],
+    "sizes": [54, 57, 60],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#006400", "#4a4a4a"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqHl2Y41dxXtWZHgNnBIOeVk9oBShlFK99SA&s",
+    "imageCollection": [
+      { "id": "img8a", "url": "https://loremflickr.com/400/400/athletic,glasses,eyewear" }
+    ]
+  },
+  {
+    "name": "Oversized Square Sunglasses",
+    "brand": "Vintage Vision",
+    "price": 72,
+    "maxQuantity": 55,
+    "description": "Oversized square frames. Maximum coverage, UV400. Statement accessory.",
+    "keywords": ["sunglasses", "oversized", "square", "fashion", "eyewear"],
+    "sizes": [56, 59, 62],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#c0c0c0", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVwztbdPq59J-6grgnSR3N-0VQjHL_hYGAGg&s",
+    "imageCollection": [
+      { "id": "img9a", "url": "https://loremflickr.com/400/400/sunglasses,fashion,eyewear" },
+      { "id": "img9b", "url": "https://loremflickr.com/400/400/glasses,square" }
+    ]
+  },
+  {
+    "name": "Titanium Rimless Glasses",
+    "brand": "TechView",
+    "price": 120,
+    "maxQuantity": 40,
+    "description": "Ultralight titanium rimless frame. Minimal look. Prescription-ready.",
+    "keywords": ["eyeglasses", "rimless", "titanium", "lightweight", "optical"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#c0c0c0", "#2f2f2f", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2lnJt8GHw1p2xGCQdP6WyklX6SafEbXURBw&s",
+    "imageCollection": [
+      { "id": "img10a", "url": "https://loremflickr.com/400/400/glasses,optical,minimal" }
+    ]
+  },
+  {
+    "name": "Retro Gradient Sunglasses",
+    "brand": "ClearSight",
+    "price": 58,
+    "maxQuantity": 75,
+    "description": "Gradient lenses from dark to light. Retro vibe, UV400. Unisex.",
+    "keywords": ["sunglasses", "gradient", "retro", "eyewear", "vintage"],
+    "sizes": [51, 54, 57],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#4a4a4a", "#8b4513"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XXCU8hUcLphSryNQCkh84521D2j26adL0w&s",
+    "imageCollection": [
+      { "id": "img11a", "url": "https://loremflickr.com/400/400/sunglasses,glasses,vintage" }
+    ]
+  },
+  {
+    "name": "Kids Flexible Eyeglasses",
+    "brand": "ActiveSight",
+    "price": 38,
+    "maxQuantity": 100,
+    "description": "Flexible, durable frames for kids. Soft nose pads, spring hinges. Prescription-ready.",
+    "keywords": ["kids", "eyeglasses", "children", "flexible", "durable"],
+    "sizes": [42, 45, 48],
+    "availableColors": ["#4169e1", "#32cd32", "#ff6347", "#2f2f2f"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDVRyp77f1ELl_XrPuCDoIQYBgNYZQ7Vf0zg&s",
+    "imageCollection": [
+      { "id": "img12a", "url": "https://loremflickr.com/400/400/children,glasses,spectacles" }
+    ]
+  },
+  {
+    "name": "Clubmaster Sunglasses",
+    "brand": "Vintage Vision",
+    "price": 85,
+    "maxQuantity": 60,
+    "description": "Browline clubmaster style. Metal brow with acetate bottom. Timeless look.",
+    "keywords": ["clubmaster", "sunglasses", "browline", "eyewear", "classic"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#8b4513", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbMiDhp86gKWPQGSwzSY4gTJl6pE1gHc9dkA&s",
+    "imageCollection": [
+      { "id": "img13a", "url": "https://loremflickr.com/400/400/browline,eyewear,sunglasses" },
+      { "id": "img13b", "url": "https://loremflickr.com/400/400/glasses,classic" }
+    ]
+  },
+  {
+    "name": "Anti-Reflective Reading Glasses +2.0",
+    "brand": "TechView",
+    "price": 32,
+    "maxQuantity": 120,
+    "description": "AR-coated readers, +2.0. Reduce glare from screens and overhead lights.",
+    "keywords": ["reading", "eyeglasses", "anti-glare", "AR", "readers"],
+    "sizes": [48, 51],
+    "availableColors": ["#2f2f2f", "#4a4a4a", "#8b4513", "#c0c0c0"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbMiDhp86gKWPQGSwzSY4gTJl6pE1gHc9dkA&s",
+    "imageCollection": [
+      { "id": "img14a", "url": "https://loremflickr.com/400/400/readers,spectacles,glasses" }
+    ]
+  },
+  {
+    "name": "Polarized Driving Sunglasses",
+    "brand": "ClearSight",
+    "price": 69,
+    "maxQuantity": 70,
+    "description": "Polarized lenses cut glare from roads and water. Ideal for driving and fishing.",
+    "keywords": ["polarized", "sunglasses", "driving", "eyewear", "glare"],
+    "sizes": [52, 55, 58],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#4a4a4a", "#8b4513"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7UCbP-iqRtE1phG8ya99JOqjK1SL2A6Wy0Q&s",
+    "imageCollection": [
+      { "id": "img15a", "url": "https://loremflickr.com/400/400/sunglasses,glasses,eyewear" }
+    ]
+  },
+  {
+    "name": "Geometric Optical Frames",
+    "brand": "Vintage Vision",
+    "price": 88,
+    "maxQuantity": 55,
+    "description": "Bold geometric shape. Acetate frame, prescription-ready. For a modern look.",
+    "keywords": ["eyeglasses", "geometric", "optical", "frames", "modern"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#2f2f2f", "#8b4513", "#1a1a1a", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKTPPMA91pb9kpFgHty6r2i4Udm8XBA8sLjQ&s",
+    "imageCollection": [
+      { "id": "img16a", "url": "https://loremflickr.com/400/400/glasses,optical,modern" },
+      { "id": "img16b", "url": "https://loremflickr.com/400/400/eyewear,spectacles" }
+    ]
+  },
+  {
+    "name": "Classic Aviator Sunglasses",
+    "brand": "ClearSight",
+    "price": 89,
+    "maxQuantity": 60,
+    "description": "Timeless aviator design with UV400 protection. Metal frame, polarized lenses. Unisex.",
+    "keywords": ["eyeglasses", "sunglasses", "aviator", "polarized", "UV400"],
+    "sizes": [52, 55, 58],
+    "availableColors": ["#2f2f2f", "#c0c0c0", "#8b4513", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEalRQrReTjGnYRoAHH1hmjNdLlfuPqorvg&s",
+    "imageCollection": [
+      { "id": "img1a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEalRQrReTjGnYRoAHH1hmjNdLlfuPqorvg&s" },
+      { "id": "img1b", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEalRQrReTjGnYRoAHH1hmjNdLlfuPqorvg&s" }
+    ]
+  },
+  {
+    "name": "Round Optical Frames",
+    "brand": "Vintage Vision",
+    "price": 75,
+    "maxQuantity": 80,
+    "description": "Retro round acetate frames. Lightweight, ideal for nearsighted or blue-light use.",
+    "keywords": ["eyeglasses", "optical", "round", "frames", "acetate"],
+    "sizes": [48, 51, 54],
+    "availableColors": ["#2f2f2f", "#8b4513", "#4a4a4a", "#654321"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2GzFIOxFcbqr-2X12ZGxjLyrF33aaXdVKOA&s",
+    "imageCollection": [
+      { "id": "img2a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2GzFIOxFcbqr-2X12ZGxjLyrF33aaXdVKOA&s" }
+    ]
+  },
+  {
+    "name": "Cat-Eye Sunglasses",
+    "brand": "ClearSight",
+    "price": 65,
+    "maxQuantity": 70,
+    "description": "Stylish cat-eye shape with gradient lenses. Perfect for driving and outdoor wear.",
+    "keywords": ["sunglasses", "cat-eye", "eyewear", "women", "fashion"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#1a1a1a", "#c0c0c0", "#8b0000", "#4a4a4a"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIM3AHLJGj6Rwyyw9_ZSPpp1xDakuI4oQbGw&s",
+    "imageCollection": [
+      { "id": "img3a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIM3AHLJGj6Rwyyw9_ZSPpp1xDakuI4oQbGw&s" },
+      { "id": "img3b", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIM3AHLJGj6Rwyyw9_ZSPpp1xDakuI4oQbGw&s" }
+    ]
+  },
+  {
+    "name": "Blue Light Blocking Glasses",
+    "brand": "TechView",
+    "price": 45,
+    "maxQuantity": 150,
+    "description": "Anti-blue-light lenses for screen use. Reduce eye strain. No prescription needed.",
+    "keywords": ["eyeglasses", "blue light", "computer", "screen", "eyestrain"],
+    "sizes": [49, 52, 55],
+    "availableColors": ["#2f2f2f", "#4a4a4a", "#8b4513", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLO0Rb64maI7bKChRXeGi7vmvpyXhSLhdBFQ&s",
+    "imageCollection": [
+      { "id": "img4a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLO0Rb64maI7bKChRXeGi7vmvpyXhSLhdBFQ&s" }
+    ]
+  },
+  {
+    "name": "Wayfarer Sunglasses",
+    "brand": "Vintage Vision",
+    "price": 79,
+    "maxQuantity": 65,
+    "description": "Iconic wayfarer design. Durable acetate, UV400 lenses. Suits all face shapes.",
+    "keywords": ["wayfarer", "sunglasses", "eyewear", "classic", "acetate"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#8b4513", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXm1QbZg3PdY0v8iUdV51RjFshHmQ2Q2Fk3w&s",
+    "imageCollection": [
+      { "id": "img5a", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXm1QbZg3PdY0v8iUdV51RjFshHmQ2Q2Fk3w&s" },
+      { "id": "img5b", "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXm1QbZg3PdY0v8iUdV51RjFshHmQ2Q2Fk3w&s" }
+    ]
+  },
+  {
+    "name": "Reading Glasses +1.5",
+    "brand": "TechView",
+    "price": 28,
+    "maxQuantity": 200,
+    "description": "Ready-made reading glasses, +1.5 strength. Lightweight frame. Great for fine print.",
+    "keywords": ["reading", "eyeglasses", "readers", "magnification", "over40"],
+    "sizes": [48, 51],
+    "availableColors": ["#2f2f2f", "#c0c0c0", "#8b4513", "#4a4a4a"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTai2JmCzM7nvc3lRNWvoMW5nkMmSStx_R5Jg&s",
+    "imageCollection": [
+      { "id": "img6a", "url": "https://loremflickr.com/400/400/readers,glasses,spectacles" }
+    ]
+  },
+  {
+    "name": "Pilot-Style Optical Frames",
+    "brand": "ClearSight",
+    "price": 95,
+    "maxQuantity": 50,
+    "description": "Pilot-shaped metal optical frames. Durable, adjustable nose pads. For prescription lenses.",
+    "keywords": ["eyeglasses", "pilot", "optical", "metal", "frames"],
+    "sizes": [52, 55, 58],
+    "availableColors": ["#c0c0c0", "#2f2f2f", "#8b4513", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiA2KFg4v2W1ymt1A_WtftnTLDs_G3eESFLg&s",
+    "imageCollection": [
+      { "id": "img7a", "url": "https://loremflickr.com/400/400/glasses,frames,optical" },
+      { "id": "img7b", "url": "https://loremflickr.com/400/400/spectacles,eyewear" }
+    ]
+  },
+  {
+    "name": "Sport Wraparound Sunglasses",
+    "brand": "ActiveSight",
+    "price": 55,
+    "maxQuantity": 90,
+    "description": "Wraparound design for running, cycling, and outdoor sports. Impact-resistant, grippy temples.",
+    "keywords": ["sport", "sunglasses", "wraparound", "running", "cycling"],
+    "sizes": [54, 57, 60],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#006400", "#4a4a4a"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqHl2Y41dxXtWZHgNnBIOeVk9oBShlFK99SA&s",
+    "imageCollection": [
+      { "id": "img8a", "url": "https://loremflickr.com/400/400/athletic,glasses,eyewear" }
+    ]
+  },
+  {
+    "name": "Oversized Square Sunglasses",
+    "brand": "Vintage Vision",
+    "price": 72,
+    "maxQuantity": 55,
+    "description": "Oversized square frames. Maximum coverage, UV400. Statement accessory.",
+    "keywords": ["sunglasses", "oversized", "square", "fashion", "eyewear"],
+    "sizes": [56, 59, 62],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#c0c0c0", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVwztbdPq59J-6grgnSR3N-0VQjHL_hYGAGg&s",
+    "imageCollection": [
+      { "id": "img9a", "url": "https://loremflickr.com/400/400/sunglasses,fashion,eyewear" },
+      { "id": "img9b", "url": "https://loremflickr.com/400/400/glasses,square" }
+    ]
+  },
+  {
+    "name": "Titanium Rimless Glasses",
+    "brand": "TechView",
+    "price": 120,
+    "maxQuantity": 40,
+    "description": "Ultralight titanium rimless frame. Minimal look. Prescription-ready.",
+    "keywords": ["eyeglasses", "rimless", "titanium", "lightweight", "optical"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#c0c0c0", "#2f2f2f", "#1a1a1a"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2lnJt8GHw1p2xGCQdP6WyklX6SafEbXURBw&s",
+    "imageCollection": [
+      { "id": "img10a", "url": "https://loremflickr.com/400/400/glasses,optical,minimal" }
+    ]
+  },
+  {
+    "name": "Retro Gradient Sunglasses",
+    "brand": "ClearSight",
+    "price": 58,
+    "maxQuantity": 75,
+    "description": "Gradient lenses from dark to light. Retro vibe, UV400. Unisex.",
+    "keywords": ["sunglasses", "gradient", "retro", "eyewear", "vintage"],
+    "sizes": [51, 54, 57],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#4a4a4a", "#8b4513"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XXCU8hUcLphSryNQCkh84521D2j26adL0w&s",
+    "imageCollection": [
+      { "id": "img11a", "url": "https://loremflickr.com/400/400/sunglasses,glasses,vintage" }
+    ]
+  },
+  {
+    "name": "Kids Flexible Eyeglasses",
+    "brand": "ActiveSight",
+    "price": 38,
+    "maxQuantity": 100,
+    "description": "Flexible, durable frames for kids. Soft nose pads, spring hinges. Prescription-ready.",
+    "keywords": ["kids", "eyeglasses", "children", "flexible", "durable"],
+    "sizes": [42, 45, 48],
+    "availableColors": ["#4169e1", "#32cd32", "#ff6347", "#2f2f2f"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDVRyp77f1ELl_XrPuCDoIQYBgNYZQ7Vf0zg&s",
+    "imageCollection": [
+      { "id": "img12a", "url": "https://loremflickr.com/400/400/children,glasses,spectacles" }
+    ]
+  },
+  {
+    "name": "Clubmaster Sunglasses",
+    "brand": "Vintage Vision",
+    "price": 85,
+    "maxQuantity": 60,
+    "description": "Browline clubmaster style. Metal brow with acetate bottom. Timeless look.",
+    "keywords": ["clubmaster", "sunglasses", "browline", "eyewear", "classic"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#8b4513", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbMiDhp86gKWPQGSwzSY4gTJl6pE1gHc9dkA&s",
+    "imageCollection": [
+      { "id": "img13a", "url": "https://loremflickr.com/400/400/browline,eyewear,sunglasses" },
+      { "id": "img13b", "url": "https://loremflickr.com/400/400/glasses,classic" }
+    ]
+  },
+  {
+    "name": "Anti-Reflective Reading Glasses +2.0",
+    "brand": "TechView",
+    "price": 32,
+    "maxQuantity": 120,
+    "description": "AR-coated readers, +2.0. Reduce glare from screens and overhead lights.",
+    "keywords": ["reading", "eyeglasses", "anti-glare", "AR", "readers"],
+    "sizes": [48, 51],
+    "availableColors": ["#2f2f2f", "#4a4a4a", "#8b4513", "#c0c0c0"],
+    "isFeatured": false,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbMiDhp86gKWPQGSwzSY4gTJl6pE1gHc9dkA&s",
+    "imageCollection": [
+      { "id": "img14a", "url": "https://loremflickr.com/400/400/readers,spectacles,glasses" }
+    ]
+  },
+  {
+    "name": "Polarized Driving Sunglasses",
+    "brand": "ClearSight",
+    "price": 69,
+    "maxQuantity": 70,
+    "description": "Polarized lenses cut glare from roads and water. Ideal for driving and fishing.",
+    "keywords": ["polarized", "sunglasses", "driving", "eyewear", "glare"],
+    "sizes": [52, 55, 58],
+    "availableColors": ["#1a1a1a", "#2f2f2f", "#4a4a4a", "#8b4513"],
+    "isFeatured": true,
+    "isRecommended": true,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7UCbP-iqRtE1phG8ya99JOqjK1SL2A6Wy0Q&s",
+    "imageCollection": [
+      { "id": "img15a", "url": "https://loremflickr.com/400/400/sunglasses,glasses,eyewear" }
+    ]
+  },
+  {
+    "name": "Geometric Optical Frames",
+    "brand": "Vintage Vision",
+    "price": 88,
+    "maxQuantity": 55,
+    "description": "Bold geometric shape. Acetate frame, prescription-ready. For a modern look.",
+    "keywords": ["eyeglasses", "geometric", "optical", "frames", "modern"],
+    "sizes": [50, 53, 56],
+    "availableColors": ["#2f2f2f", "#8b4513", "#1a1a1a", "#4a4a4a"],
+    "isFeatured": true,
+    "isRecommended": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKTPPMA91pb9kpFgHty6r2i4Udm8XBA8sLjQ&s",
+    "imageCollection": [
+      { "id": "img16a", "url": "https://loremflickr.com/400/400/glasses,optical,modern" },
+      { "id": "img16b", "url": "https://loremflickr.com/400/400/eyewear,spectacles" }
+    ]
+  }
+]
